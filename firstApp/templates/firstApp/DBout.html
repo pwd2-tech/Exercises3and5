@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Django Page With DB</title>
+</head>
+<body>
+    <p>The latest DB entries are (refresh to add more): </p>
+    <ul>
+        {% for element in var1 %}
+            <li>{{element}}</li>
+        {% endfor %}
+    </ul>
+    <p>A page refresh adds ten more.</p>
+</body>
+</html>

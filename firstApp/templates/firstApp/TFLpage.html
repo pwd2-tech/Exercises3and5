@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TFL Page</title>
+</head>
+<body>
+    <p>The latest arrivals at Kilburn Park are: </p>
+    <ul>
+        {% for element in var1 %}
+            <li>{{element}}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
